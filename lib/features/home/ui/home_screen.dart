@@ -1,6 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:vcareapp/features/home/ui/widgets/doctors_blue_container.dart';
+import 'package:vcareapp/features/home/ui/widgets/doctors_speciality_see_all.dart';
 import 'package:vcareapp/features/home/ui/widgets/home_top_bar.dart';
+
+import '../../../core/helpers/spacing.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -18,6 +22,9 @@ class HomeScreen extends StatelessWidget {
             children: [
               const HomeTopBar(),
                DoctorsBlueContainer(),
+               verticalSpace(24.h),
+               const DoctorsSpecialitySeeAll(),
+
             ],
           ),
         ),
