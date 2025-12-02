@@ -3,6 +3,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:vcareapp/features/home/ui/widgets/doctors_blue_container.dart';
 import 'package:vcareapp/features/home/ui/widgets/doctors_speciality_see_all.dart';
 import 'package:vcareapp/features/home/ui/widgets/home_top_bar.dart';
+import 'package:vcareapp/features/home/ui/widgets/specializations_list/speciality_list_view.dart';
 
 import '../../../core/helpers/spacing.dart';
 
@@ -24,7 +25,7 @@ class HomeScreen extends StatelessWidget {
                DoctorsBlueContainer(),
                verticalSpace(24.h),
                const DoctorsSpecialitySeeAll(),
-
+               SpecialityListView(),
             ],
           ),
         ),
