@@ -15,11 +15,18 @@ class DioFactory {
       dio!
         ..options.connectTimeout = timeOut
         ..options.receiveTimeout = timeOut;
+      addDioHeader();
       addDioInterceptor();
       return dio!;
     } else {
       return dio!;
     }
+  }
+
+  static void addDioHeader() {
+    dio?.options.headers = {
+      'Accept': 'application/json',
+    };
   }
 
   static void addDioInterceptor() {
